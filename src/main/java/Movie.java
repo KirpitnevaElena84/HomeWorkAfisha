@@ -1,4 +1,13 @@
-package PACKAGE_NAME;
+package com.smart.home;
 
 public class Movie {
+    private final String title;
+
+    public Movie(String title) {
+        this.title = title;
+    }
+
+    public String getTitle() {
+        return title;
+    }
 }
